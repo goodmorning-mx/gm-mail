@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gm-mail"
+version = "0.1.0"
+description = "Reusable GoodMorning Mail Sender backend client"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["gm_mail*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
